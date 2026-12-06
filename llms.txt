@@ -27,6 +27,7 @@ Current work develops wearable haptic devices based on McKibben artificial muscl
 
 ## Awards
 
+- Best Paper Award in MHS 2026 (Dec. 3, 2026)
 - SI2025 Outstanding Presentation Award (Feb. 16, 2026)
 - Best Paper Award in MHS 2025 (Nov. 25, 2025)
 - SICE International Young Authors Award in IROS 2025 (Oct. 22, 2025)
