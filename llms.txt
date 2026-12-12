@@ -46,6 +46,7 @@ Current work develops wearable haptic devices based on McKibben artificial muscl
 
 ## Peer-reviewed journal papers
 
+- [Impact of AI-Assisted Micromanipulation on Novice ICSI Performance and Embryonic Development](https://doi.org/10.1109/ACCESS.2026.3761997) — R. Mori, K. Miyajima, K. Hano, H. Hagiwara, K. Yokoe, M. Takasu, and T. Aoyama. IEEE Access, Early Access, Dec. 2026.
 - [Immersive Micromanipulation Integrating Pipette and Injector Operations with McKibben-Based Haptic Sensations for Workload Reduction](https://doi.org/10.1109/ACCESS.2026.3717843) — K. Yokoe, S. Saito, Y. Funabora, T. Isomura, and T. Aoyama. IEEE Access, vol. 14, pp. 116393–116404, Jul. 2026.
 - [Automatic Field-of-View Adjustment for a View-Expansive Microscope via LSTM-Based Gaze and Pipette Motion Interpretation](https://doi.org/10.1109/ACCESS.2025.3624246) — K. Yokoe, T. Hara, and T. Aoyama. IEEE Access, vol. 13, pp. 182915–182923, Oct. 2025.
 - [Intuitive Hand Positional Guidance Using McKibben-Based Surface Tactile Sensations to Shoulder and Elbow](https://doi.org/10.1109/lra.2025.3540579) — K. Yokoe, Y. Funabora, and T. Aoyama. IEEE Robotics and Automation Letters, vol. 10, no. 4, pp. 3254–3261, Apr. 2025.
