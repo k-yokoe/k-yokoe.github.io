@@ -25,11 +25,6 @@ Current work develops wearable haptic devices based on McKibben artificial muscl
 - Apr. 2021 – Mar. 2023: Master's Course, Department of Micro-Nano Mechanical Science and Engineering, Graduate School of Engineering, Nagoya University
 - Apr. 2017 – Mar. 2021: Bachelor's Course, Department of Mechanical and Aerospace Engineering, Nagoya University
 
-## Teaching
-
-- Oct. 2026 – present: Control Engineering I with Exercises, Department of Mechanical and Aerospace Engineering, School of Engineering, Nagoya University (co-taught with Prof. Tadayoshi Aoyama)
-- Apr. 2026 – present: Experiments and Workshop Practice in Mechanical and Aerospace Engineering 1 and 2, Department of Mechanical and Aerospace Engineering, School of Engineering, Nagoya University (basic theme "Analog Electronic Circuits")
-
 ## Awards
 
 - Best Paper Award in MHS 2026 (Dec. 3, 2026)
@@ -59,3 +54,8 @@ Current work develops wearable haptic devices based on McKibben artificial muscl
 - [Funabot-Suit: A bio-inspired and McKibben muscle-actuated suit for natural kinesthetic perception](https://doi.org/10.1016/j.birob.2023.100127) — Y. Peng, Y. Sakai, K. Nakagawa, Y. Funabora, T. Aoyama, K. Yokoe, and S. Doki. Biomimetic Intelligence and Robotics, vol. 3, no. 4, p. 100127, Dec. 2023.
 - [Micromanipulation System Capable of Simultaneously Presenting High-Resolution and Large Field-of-View Images in Real-Time](https://doi.org/10.1109/access.2023.3264785) — T. Aoyama, S. Takeno, K. Yokoe, K. Hano, M. Takasu, M. Takeuchi, and Y. Hasegawa. IEEE Access, vol. 11, pp. 34274–34285, Apr. 2023.
 - [An immersive micro-manipulation system using real-time 3D imaging microscope and 3D operation interface for high-speed and accurate micro-manipulation](https://doi.org/10.1186/s40648-022-00228-6) — K. Yokoe, T. Aoyama, T. Fujishiro, M. Takeuchi, and Y. Hasegawa. ROBOMECH Journal, vol. 9, Art. no. 16, Jun. 2022. (ROBOMECH Journal Best Paper)
+
+## Teaching
+
+- Oct. 2026 – present: Control Engineering I with Exercises
+- Apr. 2026 – present: Experiments and Workshop Practice in Mechanical and Aerospace Engineering 1 and 2

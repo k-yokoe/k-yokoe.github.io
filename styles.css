@@ -601,6 +601,17 @@ h3 {
     text-decoration: underline;
 }
 
+.timeline a {
+    color: var(--accent-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.timeline a:hover {
+    color: var(--primary-color);
+    text-decoration: underline;
+}
+
 /* Footer */
 footer {
     text-align: center;
