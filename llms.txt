@@ -28,14 +28,14 @@ Current work develops wearable haptic devices based on McKibben artificial muscl
 ## Awards
 
 - Best Paper Award in MHS 2026 (Dec. 3, 2026)
-- SI2025 Outstanding Presentation Award (Feb. 16, 2026)
+- SI2025 優秀講演賞 (Feb. 16, 2026)
 - Best Paper Award in MHS 2025 (Nov. 25, 2025)
 - SICE International Young Authors Award in IROS 2025 (Oct. 22, 2025)
 - Best Paper Award in MHS 2023 (Nov. 22, 2023)
-- Certificate of Merit for ROBOMECH Journal Best Paper (Jun. 29, 2023)
-- SICE Outstanding Student Award (Mar. 27, 2023)
+- 日本機械学会ロボティクス・メカトロニクス部門欧文誌表彰 (Jun. 29, 2023)
+- SICE 優秀学生賞 (Mar. 27, 2023)
 - Best Paper Award in MHS 2022 (Nov. 30, 2022)
-- The Japan Society of Mechanical Engineers Young Engineers Fellow Award (Jun. 2, 2022)
+- JSME Fellowship Outstanding Presentation Award for Young Engineers (Jun. 2, 2022)
 
 ## Research topics
 
@@ -59,4 +59,5 @@ Current work develops wearable haptic devices based on McKibben artificial muscl
 ## Teaching
 
 - Oct. 2026 – present: Control Engineering I with Exercises
-- Apr. 2026 – present: Experiments and Workshop Practice in Mechanical and Aerospace Engineering 1 and 2
+- Oct. 2025 – present: Experiments and Workshop Practice in Mechanical and Aerospace Engineering 1 and 2
+- Oct. 2025 – present: 機械・航空宇宙システム研修
